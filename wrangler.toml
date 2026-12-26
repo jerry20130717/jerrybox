@@ -1,0 +1,15 @@
+name = "jerrybox"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# KV 命名空间（部署时需要创建）
+[[kv_namespaces]]
+binding = "MESSAGES"
+id = "YOUR_KV_NAMESPACE_ID"          # 部署前替换
+preview_id = "YOUR_KV_PREVIEW_ID"    # 本地预览用
+
+# 自定义域名绑定后可在 Cloudflare 控制台操作
+# routes = [
+#   { pattern = "jerrybox.com/*", zone_name = "jerrybox.com" },
+#   { pattern = "www.jerrybox.com/*", zone_name = "jerrybox.com" }
+# ]
