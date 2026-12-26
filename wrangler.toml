@@ -5,7 +5,7 @@ compatibility_date = "2024-12-01"
 # KV 命名空间（部署时需要创建）
 [[kv_namespaces]]
 binding = "MESSAGES"
-id = "99edcad28ca546819c19d3dfd40a6bce"          # 部署前替换
+id = "8978dcf65b9741bd912e6cc12b6a5239"          # 部署前替换
 preview_id = "YOUR_KV_PREVIEW_ID"    # 本地预览用
 
 # 自定义域名绑定后可在 Cloudflare 控制台操作
